@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#141414"/>
+      <stop offset="100%" stop-color="#090909"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="78%" cy="22%" r="55%">
+      <stop offset="0%" stop-color="#8B0D1A" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#8B0D1A" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="750" fill="url(#bg)"/>
+  <rect width="1200" height="750" fill="url(#glow)"/>
+  <rect x="44" y="44" width="1112" height="662" rx="22" fill="#101010" stroke="#F5F2ED" stroke-opacity="0.12" stroke-width="1.5"/>
+  <!-- Top window bar -->
+  <rect x="44" y="44" width="1112" height="54" rx="22" fill="#161616"/>
+  <rect x="44" y="76" width="1112" height="22" fill="#161616"/>
+  <circle cx="82" cy="71" r="6" fill="#E03A4E"/>
+  <circle cx="104" cy="71" r="6" fill="#F5F2ED" fill-opacity="0.25"/>
+  <circle cx="126" cy="71" r="6" fill="#F5F2ED" fill-opacity="0.25"/>
+  <text x="164" y="76" fill="#F5F2ED" fill-opacity="0.6" font-family="ui-monospace, monospace" font-size="15" letter-spacing="2">VASTRA-TRACK-S.VERCEL.APP · MULTI-BRAND SAAS</text>
+  <rect x="935" y="57" width="190" height="28" rx="14" fill="#8B0D1A" fill-opacity="0.25" stroke="#8B0D1A"/>
+  <text x="1030" y="76" text-anchor="middle" fill="#E03A4E" font-family="ui-monospace, monospace" font-size="12" letter-spacing="1.5">SUPABASE RLS ACTIVE</text>
+
+  <!-- Sidebar -->
+  <rect x="68" y="122" width="220" height="556" rx="14" fill="#151515" stroke="#F5F2ED" stroke-opacity="0.08"/>
+  <text x="92" y="164" fill="#E03A4E" font-family="ui-monospace, monospace" font-size="13" letter-spacing="2">TAILOR OPS</text>
+  <text x="92" y="196" fill="#F5F2ED" font-family="sans-serif" font-weight="700" font-size="24">Vastra Track</text>
+  <rect x="88" y="226" width="180" height="40" rx="10" fill="#8B0D1A"/>
+  <text x="108" y="251" fill="#F5F2ED" font-family="ui-monospace, monospace" font-size="13">01 · Dashboard</text>
+  <rect x="88" y="278" width="180" height="38" rx="10" fill="#0B0B0B" stroke="#F5F2ED" stroke-opacity="0.08"/>
+  <text x="108" y="302" fill="#F5F2ED" fill-opacity="0.7" font-family="ui-monospace, monospace" font-size="13">02 · Customers</text>
+  <rect x="88" y="328" width="180" height="38" rx="10" fill="#0B0B0B" stroke="#F5F2ED" stroke-opacity="0.08"/>
+  <text x="108" y="352" fill="#F5F2ED" fill-opacity="0.7" font-family="ui-monospace, monospace" font-size="13">03 · Measurements</text>
+  <rect x="88" y="378" width="180" height="38" rx="10" fill="#0B0B0B" stroke="#F5F2ED" stroke-opacity="0.08"/>
+  <text x="108" y="402" fill="#F5F2ED" fill-opacity="0.7" font-family="ui-monospace, monospace" font-size="13">04 · Worker Queue</text>
+  <rect x="88" y="428" width="180" height="38" rx="10" fill="#0B0B0B" stroke="#F5F2ED" stroke-opacity="0.08"/>
+  <text x="108" y="452" fill="#F5F2ED" fill-opacity="0.7" font-family="ui-monospace, monospace" font-size="13">05 · Billing &amp; SMS</text>
+
+  <rect x="88" y="556" width="180" height="98" rx="12" fill="#1C0B0E" stroke="#8B0D1A" stroke-opacity="0.5"/>
+  <text x="104" y="584" fill="#E03A4E" font-family="ui-monospace, monospace" font-size="11" letter-spacing="1.5">TWILIO DISPATCH</text>
+  <text x="104" y="610" fill="#F5F2ED" font-family="sans-serif" font-size="14" font-weight="600">Order #VT-408 Ready</text>
+  <text x="104" y="632" fill="#F5F2ED" fill-opacity="0.6" font-family="ui-monospace, monospace" font-size="11">SMS Sent · Multilingual</text>
+
+  <!-- Main area KPI cards -->
+  <rect x="312" y="122" width="260" height="120" rx="14" fill="#151515" stroke="#F5F2ED" stroke-opacity="0.1"/>
+  <text x="336" y="156" fill="#F5F2ED" fill-opacity="0.55" font-family="ui-monospace, monospace" font-size="12" letter-spacing="1.5">ACTIVE ORDERS</text>
+  <text x="336" y="206" fill="#F5F2ED" font-family="sans-serif" font-weight="800" font-size="42">148</text>
+  <text x="435" y="204" fill="#E03A4E" font-family="ui-monospace, monospace" font-size="13">STITCHING + QC</text>
+
+  <rect x="594" y="122" width="260" height="120" rx="14" fill="#151515" stroke="#F5F2ED" stroke-opacity="0.1"/>
+  <text x="618" y="156" fill="#F5F2ED" fill-opacity="0.55" font-family="ui-monospace, monospace" font-size="12" letter-spacing="1.5">WORKERS ONLINE</text>
+  <text x="618" y="206" fill="#F5F2ED" font-family="sans-serif" font-weight="800" font-size="42">14</text>
+  <text x="688" y="204" fill="#E03A4E" font-family="ui-monospace, monospace" font-size="13">ROLE-SCOPED</text>
+
+  <rect x="876" y="122" width="254" height="120" rx="14" fill="#151515" stroke="#8B0D1A" stroke-opacity="0.5"/>
+  <text x="900" y="156" fill="#E03A4E" font-family="ui-monospace, monospace" font-size="12" letter-spacing="1.5">SHOP ISOLATION</text>
+  <text x="900" y="206" fill="#F5F2ED" font-family="sans-serif" font-weight="800" font-size="36">100%</text>
+  <text x="1008" y="204" fill="#F5F2ED" fill-opacity="0.65" font-family="ui-monospace, monospace" font-size="12">RLS POLICY</text>
+
+  <!-- Order pipeline panel -->
+  <rect x="312" y="266" width="818" height="236" rx="14" fill="#151515" stroke="#F5F2ED" stroke-opacity="0.1"/>
+  <text x="338" y="302" fill="#F5F2ED" font-family="sans-serif" font-weight="700" font-size="18">Live Tailoring Order &amp; Measurement Pipeline</text>
+  <text x="960" y="302" fill="#E03A4E" font-family="ui-monospace, monospace" font-size="12">DARK MODE · EN / HI / MR</text>
+
+  <rect x="338" y="328" width="766" height="44" rx="8" fill="#0D0D0D"/>
+  <text x="358" y="355" fill="#E03A4E" font-family="ui-monospace, monospace" font-size="13">#VT-409</text>
+  <text x="455" y="355" fill="#F5F2ED" font-family="sans-serif" font-size="14">Bespoke Kurta Set · Master Tailor: R. Shinde</text>
+  <rect x="965" y="338" width="120" height="24" rx="12" fill="#8B0D1A" fill-opacity="0.3" stroke="#8B0D1A"/>
+  <text x="1025" y="354" text-anchor="middle" fill="#F5F2ED" font-family="ui-monospace, monospace" font-size="11">IN STITCHING</text>
+
+  <rect x="338" y="384" width="766" height="44" rx="8" fill="#0D0D0D"/>
+  <text x="358" y="411" fill="#E03A4E" font-family="ui-monospace, monospace" font-size="13">#VT-408</text>
+  <text x="455" y="411" fill="#F5F2ED" font-family="sans-serif" font-size="14">3-Piece Suit · Balance Paid · Twilio SMS Sent</text>
+  <rect x="965" y="394" width="120" height="24" rx="12" fill="#F5F2ED" fill-opacity="0.1"/>
+  <text x="1025" y="410" text-anchor="middle" fill="#F5F2ED" font-family="ui-monospace, monospace" font-size="11">READY</text>
+
+  <rect x="338" y="440" width="766" height="44" rx="8" fill="#0D0D0D"/>
+  <text x="358" y="467" fill="#E03A4E" font-family="ui-monospace, monospace" font-size="13">#VT-407</text>
+  <text x="455" y="467" fill="#F5F2ED" font-family="sans-serif" font-size="14">Bridal Lehenga Alterations · Measurement Profile Saved</text>
+  <rect x="965" y="450" width="120" height="24" rx="12" fill="#8B0D1A" fill-opacity="0.3" stroke="#8B0D1A"/>
+  <text x="1025" y="466" text-anchor="middle" fill="#F5F2ED" font-family="ui-monospace, monospace" font-size="11">ASSIGNED</text>
+
+  <!-- Bottom stack badges -->
+  <rect x="312" y="524" width="818" height="154" rx="14" fill="#151515" stroke="#F5F2ED" stroke-opacity="0.1"/>
+  <text x="338" y="560" fill="#E03A4E" font-family="ui-monospace, monospace" font-size="12" letter-spacing="2">ARCHITECTURE HIGHLIGHTS</text>
+  <text x="338" y="596" fill="#F5F2ED" font-family="sans-serif" font-size="16">• Shop-owner &amp; worker RBAC with PostgreSQL Row-Level Security</text>
+  <text x="338" y="626" fill="#F5F2ED" fill-opacity="0.8" font-family="sans-serif" font-size="16">• Unified customer CRM, measurement logs, billing &amp; inventory</text>
+  <text x="338" y="656" fill="#F5F2ED" fill-opacity="0.8" font-family="sans-serif" font-size="16">• React + TypeScript + Tailwind CSS + Supabase + Twilio</text>
+</svg>

@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#141414"/>
+      <stop offset="100%" stop-color="#090909"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="24%" cy="28%" r="55%">
+      <stop offset="0%" stop-color="#8B0D1A" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#8B0D1A" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="750" fill="url(#bg)"/>
+  <rect width="1200" height="750" fill="url(#glow)"/>
+  <rect x="44" y="44" width="1112" height="662" rx="22" fill="#101010" stroke="#F5F2ED" stroke-opacity="0.12" stroke-width="1.5"/>
+  <rect x="44" y="44" width="1112" height="54" rx="22" fill="#161616"/>
+  <rect x="44" y="76" width="1112" height="22" fill="#161616"/>
+  <circle cx="82" cy="71" r="6" fill="#E03A4E"/>
+  <circle cx="104" cy="71" r="6" fill="#F5F2ED" fill-opacity="0.25"/>
+  <circle cx="126" cy="71" r="6" fill="#F5F2ED" fill-opacity="0.25"/>
+  <text x="164" y="76" fill="#F5F2ED" fill-opacity="0.6" font-family="ui-monospace, monospace" font-size="15" letter-spacing="2">RENT-PILOT-FRONTEND.VERCEL.APP · PWA</text>
+  <rect x="945" y="57" width="180" height="28" rx="14" fill="#8B0D1A" fill-opacity="0.25" stroke="#8B0D1A"/>
+  <text x="1035" y="76" text-anchor="middle" fill="#E03A4E" font-family="ui-monospace, monospace" font-size="12" letter-spacing="1.5">FASTAPI + POSTGRES</text>
+
+  <!-- Left Landlord Panel -->
+  <rect x="74" y="124" width="650" height="552" rx="16" fill="#151515" stroke="#F5F2ED" stroke-opacity="0.1"/>
+  <text x="106" y="168" fill="#E03A4E" font-family="ui-monospace, monospace" font-size="13" letter-spacing="2">PROPERTY &amp; TENANT MANAGEMENT</text>
+  <text x="106" y="212" fill="#F5F2ED" font-family="sans-serif" font-weight="800" font-size="36">RentPilot Ledger</text>
+
+  <!-- Sub-meter calc box -->
+  <rect x="106" y="240" width="586" height="150" rx="14" fill="#0D0D0D" stroke="#8B0D1A" stroke-opacity="0.45"/>
+  <text x="132" y="276" fill="#E03A4E" font-family="ui-monospace, monospace" font-size="12" letter-spacing="1.5">AUTOMATED SUB-METER UTILITY ENGINE</text>
+  <text x="132" y="314" fill="#F5F2ED" font-family="sans-serif" font-weight="700" font-size="22">Prev: 1,420 kWh  →  Curr: 1,565 kWh  (145 Units)</text>
+  <text x="132" y="348" fill="#F5F2ED" fill-opacity="0.7" font-family="ui-monospace, monospace" font-size="14">Rent ₹9,500 + Electricity ₹1,305 = Total Due ₹10,805</text>
+  <text x="132" y="372" fill="#E03A4E" font-family="ui-monospace, monospace" font-size="12">UPI &amp; Digital Receipt Auto-Generated</text>
+
+  <!-- Tenant rows -->
+  <rect x="106" y="414" width="586" height="72" rx="12" fill="#0D0D0D" stroke="#F5F2ED" stroke-opacity="0.08"/>
+  <text x="130" y="446" fill="#F5F2ED" font-family="sans-serif" font-weight="700" font-size="17">Unit 201 · Lease Verified</text>
+  <text x="130" y="470" fill="#F5F2ED" fill-opacity="0.6" font-family="ui-monospace, monospace" font-size="12">Due 5th · WhatsApp Reminder Sent</text>
+  <rect x="556" y="435" width="112" height="28" rx="14" fill="#8B0D1A"/>
+  <text x="612" y="454" text-anchor="middle" fill="#F5F2ED" font-family="ui-monospace, monospace" font-size="11">REMIND</text>
+
+  <rect x="106" y="502" width="586" height="72" rx="12" fill="#0D0D0D" stroke="#F5F2ED" stroke-opacity="0.08"/>
+  <text x="130" y="534" fill="#F5F2ED" font-family="sans-serif" font-weight="700" font-size="17">Unit 104 · Rent Settled</text>
+  <text x="130" y="558" fill="#F5F2ED" fill-opacity="0.6" font-family="ui-monospace, monospace" font-size="12">Paid via UPI · Digital Receipt #RP-904</text>
+  <rect x="556" y="523" width="112" height="28" rx="14" fill="#F5F2ED" fill-opacity="0.12"/>
+  <text x="612" y="542" text-anchor="middle" fill="#F5F2ED" font-family="ui-monospace, monospace" font-size="11">PAID</text>
+
+  <text x="106" y="630" fill="#F5F2ED" fill-opacity="0.7" font-family="ui-monospace, monospace" font-size="13">React · FastAPI · PostgreSQL · Tailwind CSS · Installable PWA</text>
+
+  <!-- Mobile PWA preview frame on right -->
+  <rect x="760" y="124" width="364" height="552" rx="34" fill="#0B0B0B" stroke="#8B0D1A" stroke-width="2"/>
+  <rect x="892" y="142" width="100" height="10" rx="5" fill="#222"/>
+  <text x="794" y="196" fill="#E03A4E" font-family="ui-monospace, monospace" font-size="12" letter-spacing="1.5">MOBILE-FIRST PWA</text>
+  <text x="794" y="232" fill="#F5F2ED" font-family="sans-serif" font-weight="800" font-size="28">Digital Receipt</text>
+  <rect x="794" y="258" width="296" height="220" rx="16" fill="#161616" stroke="#F5F2ED" stroke-opacity="0.1"/>
+  <text x="818" y="294" fill="#F5F2ED" fill-opacity="0.6" font-family="ui-monospace, monospace" font-size="12">MONTHLY INVOICE</text>
+  <text x="818" y="338" fill="#F5F2ED" font-family="sans-serif" font-weight="800" font-size="38">₹10,805</text>
+  <line x1="818" y1="362" x2="1066" y2="362" stroke="#F5F2ED" stroke-opacity="0.1"/>
+  <text x="818" y="394" fill="#F5F2ED" fill-opacity="0.8" font-family="ui-monospace, monospace" font-size="13">Base Rent ........ ₹9,500</text>
+  <text x="818" y="422" fill="#F5F2ED" fill-opacity="0.8" font-family="ui-monospace, monospace" font-size="13">Sub-meter ........ ₹1,305</text>
+  <text x="818" y="454" fill="#E03A4E" font-family="ui-monospace, monospace" font-size="12">Status: Verified UPI</text>
+  <rect x="794" y="508" width="296" height="52" rx="14" fill="#8B0D1A"/>
+  <text x="942" y="540" text-anchor="middle" fill="#F5F2ED" font-family="ui-monospace, monospace" font-size="13" font-weight="700">1-CLICK WHATSAPP REMINDER</text>
+  <rect x="794" y="576" width="296" height="48" rx="14" fill="#151515" stroke="#F5F2ED" stroke-opacity="0.15"/>
+  <text x="942" y="606" text-anchor="middle" fill="#F5F2ED" font-family="ui-monospace, monospace" font-size="12">EXPORT LEASE HISTORY</text>
+</svg>

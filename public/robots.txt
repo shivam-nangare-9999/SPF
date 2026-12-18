@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://shivam-nangare-pf-portfolio.vercel.app/sitemap.xml

@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#141414"/>
+      <stop offset="100%" stop-color="#090909"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="30%" cy="75%" r="55%">
+      <stop offset="0%" stop-color="#8B0D1A" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#8B0D1A" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="750" fill="url(#bg)"/>
+  <rect width="1200" height="750" fill="url(#glow)"/>
+  <rect x="44" y="44" width="1112" height="662" rx="22" fill="#101010" stroke="#F5F2ED" stroke-opacity="0.12" stroke-width="1.5"/>
+  <rect x="44" y="44" width="1112" height="54" rx="22" fill="#161616"/>
+  <rect x="44" y="76" width="1112" height="22" fill="#161616"/>
+  <circle cx="82" cy="71" r="6" fill="#E03A4E"/>
+  <circle cx="104" cy="71" r="6" fill="#F5F2ED" fill-opacity="0.25"/>
+  <circle cx="126" cy="71" r="6" fill="#F5F2ED" fill-opacity="0.25"/>
+  <text x="164" y="76" fill="#F5F2ED" fill-opacity="0.6" font-family="ui-monospace, monospace" font-size="15" letter-spacing="2">AGRIGURU · MAHARASHTRA KRUSHI DARSHAN</text>
+
+  <!-- Hero Banner inside frame -->
+  <rect x="76" y="128" width="1048" height="190" rx="16" fill="#171717" stroke="#8B0D1A" stroke-opacity="0.4"/>
+  <text x="114" y="178" fill="#E03A4E" font-family="ui-monospace, monospace" font-size="13" letter-spacing="2">REGIONAL AGRICULTURE PORTAL</text>
+  <text x="114" y="232" fill="#F5F2ED" font-family="sans-serif" font-weight="800" font-size="44">Maharashtra Krushi Darshan</text>
+  <text x="114" y="274" fill="#F5F2ED" fill-opacity="0.72" font-family="sans-serif" font-size="18">Seasonal crop &amp; seed guidance, district production trends, and farmer resources.</text>
+
+  <!-- 3 District / Season Cards -->
+  <rect x="76" y="346" width="330" height="324" rx="16" fill="#151515" stroke="#F5F2ED" stroke-opacity="0.1"/>
+  <text x="106" y="390" fill="#E03A4E" font-family="ui-monospace, monospace" font-size="12" letter-spacing="1.5">KHARIF &amp; RABI CROPS</text>
+  <text x="106" y="428" fill="#F5F2ED" font-family="sans-serif" font-weight="700" font-size="24">Seasonal Seed Guide</text>
+  <text x="106" y="468" fill="#F5F2ED" fill-opacity="0.75" font-family="sans-serif" font-size="15">• Soybean, Cotton, Jowar, Sugarcane</text>
+  <text x="106" y="498" fill="#F5F2ED" fill-opacity="0.75" font-family="sans-serif" font-size="15">• Sowing windows &amp; soil suitability</text>
+  <text x="106" y="528" fill="#F5F2ED" fill-opacity="0.75" font-family="sans-serif" font-size="15">• Water &amp; fertilizer planning</text>
+  <rect x="106" y="590" width="160" height="34" rx="17" fill="#8B0D1A" fill-opacity="0.25" stroke="#8B0D1A"/>
+  <text x="186" y="612" text-anchor="middle" fill="#F5F2ED" font-family="ui-monospace, monospace" font-size="12">SEASONAL DATA</text>
+
+  <rect x="435" y="346" width="330" height="324" rx="16" fill="#151515" stroke="#F5F2ED" stroke-opacity="0.1"/>
+  <text x="465" y="390" fill="#E03A4E" font-family="ui-monospace, monospace" font-size="12" letter-spacing="1.5">36 DISTRICTS</text>
+  <text x="465" y="428" fill="#F5F2ED" font-family="sans-serif" font-weight="700" font-size="24">District Insights</text>
+  <text x="465" y="468" fill="#F5F2ED" fill-opacity="0.75" font-family="sans-serif" font-size="15">• Pune, Nashik, Nagpur, Kolhapur</text>
+  <text x="465" y="498" fill="#F5F2ED" fill-opacity="0.75" font-family="sans-serif" font-size="15">• Historical production trends</text>
+  <text x="465" y="528" fill="#F5F2ED" fill-opacity="0.75" font-family="sans-serif" font-size="15">• Agro-climatic zone breakdown</text>
+  <rect x="465" y="590" width="160" height="34" rx="17" fill="#8B0D1A" fill-opacity="0.25" stroke="#8B0D1A"/>
+  <text x="545" y="612" text-anchor="middle" fill="#F5F2ED" font-family="ui-monospace, monospace" font-size="12">DISTRICT ATLAS</text>
+
+  <rect x="794" y="346" width="330" height="324" rx="16" fill="#151515" stroke="#F5F2ED" stroke-opacity="0.1"/>
+  <text x="824" y="390" fill="#E03A4E" font-family="ui-monospace, monospace" font-size="12" letter-spacing="1.5">FARMER RESOURCES</text>
+  <text x="824" y="428" fill="#F5F2ED" font-family="sans-serif" font-weight="700" font-size="24">Krushi Heritage</text>
+  <text x="824" y="468" fill="#F5F2ED" fill-opacity="0.75" font-family="sans-serif" font-size="15">• Maharashtra agriculture history</text>
+  <text x="824" y="498" fill="#F5F2ED" fill-opacity="0.75" font-family="sans-serif" font-size="15">• Scheme &amp; advisory links</text>
+  <text x="824" y="528" fill="#F5F2ED" fill-opacity="0.75" font-family="sans-serif" font-size="15">• HTML · Tailwind CSS · JavaScript</text>
+  <rect x="824" y="590" width="160" height="34" rx="17" fill="#8B0D1A"/>
+  <text x="904" y="612" text-anchor="middle" fill="#F5F2ED" font-family="ui-monospace, monospace" font-size="12">EXPLORE GUIDE</text>
+</svg>

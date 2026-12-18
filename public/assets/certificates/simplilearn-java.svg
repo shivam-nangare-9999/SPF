@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 720" width="1000" height="720">
+  <rect width="1000" height="720" fill="#F6EFE2"/>
+  <rect x="28" y="28" width="944" height="664" fill="none" stroke="#1A1A1A" stroke-width="2.5"/>
+  <rect x="40" y="40" width="920" height="640" fill="none" stroke="#C9A96A" stroke-width="1.5"/>
+  <text x="500" y="116" text-anchor="middle" fill="#8B0D1A" font-family="ui-monospace, monospace" font-size="16" letter-spacing="5">SIMPLILEARN | SKILLUP · CERTIFICATION</text>
+  <line x1="320" y1="138" x2="680" y2="138" stroke="#C9A96A" stroke-width="2"/>
+  <text x="500" y="212" text-anchor="middle" fill="#141414" font-family="Georgia, serif" font-weight="700" font-size="40">Java Programming for Beginners</text>
+  <text x="500" y="270" text-anchor="middle" fill="#4A453E" font-family="ui-monospace, monospace" font-size="15" letter-spacing="3">AWARDED TO</text>
+  <text x="500" y="346" text-anchor="middle" fill="#8B0D1A" font-family="Georgia, serif" font-style="italic" font-size="56">Shivam Nangare</text>
+  <line x1="250" y1="370" x2="750" y2="370" stroke="#141414" stroke-opacity="0.2" stroke-width="1.5"/>
+  <text x="500" y="432" text-anchor="middle" fill="#2A2622" font-family="sans-serif" font-size="21">Completed Java programming fundamentals covering OOP concepts, core syntax,</text>
+  <text x="500" y="466" text-anchor="middle" fill="#2A2622" font-family="sans-serif" font-size="21">and backend-oriented development building blocks via Simplilearn | Skillup.</text>
+  <rect x="330" y="542" width="340" height="54" rx="27" fill="#141414"/>
+  <text x="500" y="575" text-anchor="middle" fill="#D8BC7E" font-family="ui-monospace, monospace" font-size="15" letter-spacing="2">SIMPLILEARN | SKILLUP</text>
+</svg>
